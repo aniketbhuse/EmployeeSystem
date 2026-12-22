@@ -1,0 +1,113 @@
+﻿
+@model IEnumerable<EmployeeSystem.Models.MasterEmployee>
+
+@{
+    ViewData["Title"] = "Employee List";
+}
+
+<div class="container-fluid mt-4">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Employee List</h2>
+
+        <a asp-controller="Home"
+           asp-action="Index"
+           class="btn btn-primary">
+            + Add Employee
+        </a>
+    </div>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show">
+            @TempData["SuccessMessage"]
+            <button type="button" class="btn-close"
+                    data-bs-dismiss="alert"></button>
+        </div>
+    }
+
+    <div class="card shadow-sm">
+        <div class="card-body">
+
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped table-hover align-middle">
+
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Employee ID</th>
+                            <th>Employee Code</th>
+                            <th>Full Name</th>
+                            <th>Gender</th>
+                            <th>Date of Birth</th>
+                            <th>Blood Group</th>
+                            <th>Marital Status</th>
+                            <th>Email</th>
+                            <th>Mobile Number</th>
+                            <th>Address</th>
+                            <th>Department</th>
+                            <th>Designation</th>
+                            <th>Joining Date</th>
+                            <th>Employment Type</th>
+                            <th>Reporting Manager</th>
+                            <th>Salary</th>
+                            <th>Employee Status</th>
+                            <th>Created Date</th>
+                            <th>Updated Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        @if (Model != null && Model.Any())
+                        {
+                            @foreach (var employee in Model)
+                            {
+                                <tr>
+                                    <td>@employee.EmployeeId</td>
+                                    <td>@employee.EmployeeCode</td>
+                                    <td>@employee.FullName</td>
+                                    <td>@employee.Gender</td>
+                                    <td>@employee.DateOfBirth?.ToString("dd-MM-yyyy")</td>
+                                    <td>@employee.BloodGroup</td>
+                                    <td>@employee.MaritalStatus</td>
+                                    <td>@employee.Email</td>
+                                    <td>@employee.MobileNumber</td>
+                                    <td>@employee.Address</td>
+                                    <td>@employee.Department</td>
+                                    <td>@employee.Designation</td>
+                                    <td>@employee.JoiningDate.ToString("dd-MM-yyyy")</td>
+                                    <td>@employee.EmploymentType</td>
+                                    <td>@employee.ReportingManager</td>
+                                    <td>@employee.Salary.ToString("N2")</td>
+                                    <td>
+                                        @if (employee.EmployeeStatus == "Active")
+                                        {
+                                            <span class="badge bg-success">Active</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-danger">
+                                                @employee.EmployeeStatus
+                                            </span>
+                                        }
+                                    </td>
+                                    <td>@employee.CreatedDate.ToString("dd-MM-yyyy")</td>
+                                    <td>@employee.UpdatedDate?.ToString("dd-MM-yyyy")</td>
+                                </tr>
+                            }
+                        }
+                        else
+                        {
+                            <tr>
+                                <td colspan="19" class="text-center">
+                                    No employee records found.
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+
+                </table>
+            </div>
+
+        </div>
+    </div>
+</div>

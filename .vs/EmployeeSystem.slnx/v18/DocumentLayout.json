@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\EmployeeSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\models\\masteremployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\models\\masteremployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MasterEmployee.cs",
+              "DocumentMoniker": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Models\\MasterEmployee.cs",
+              "RelativeDocumentMoniker": "EmployeeSystem\\Models\\MasterEmployee.cs",
+              "ToolTip": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Models\\MasterEmployee.cs",
+              "RelativeToolTip": "EmployeeSystem\\Models\\MasterEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T15:17:03.358Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "EmployeeSystem\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "EmployeeSystem\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAwHsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T14:17:09.423Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "EmployeeSystem\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "EmployeeSystem\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAAG0AAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-22T14:06:56.912Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "EmployeeSystem\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "EmployeeSystem\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-22T13:56:02.819Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EmployeeSystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EmployeeSystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAADwvz8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-22T13:43:38.298Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "EmployeeSystem\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "EmployeeSystem\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAawE8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-22T14:53:34.287Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "EmployeeSystem\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "EmployeeSystem\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAuwBcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:56:08.748Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeSystem\\Program.cs",
+              "ToolTip": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Program.cs",
+              "RelativeToolTip": "EmployeeSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:56:32.581Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
