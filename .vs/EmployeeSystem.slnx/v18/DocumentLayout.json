@@ -3,36 +3,36 @@
   "WorkspaceRootPath": "D:\\Project\\EmployeeSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\models\\masteremployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\models\\masteremployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\models\\masteremployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\models\\masteremployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6441E7A2-02CD-46C3-BAF7-C11BF53FCAF6}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|d:\\project\\employeesystem\\employeesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,7 +42,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -50,7 +50,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "MasterEmployee.cs",
               "DocumentMoniker": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Models\\MasterEmployee.cs",
               "RelativeDocumentMoniker": "EmployeeSystem\\Models\\MasterEmployee.cs",
@@ -64,21 +64,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "EmployeeSystem\\Controllers\\HomeController.cs",
-              "ToolTip": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "EmployeeSystem\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAADoAAAAAAAAAAAAAwHsAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T14:17:09.423Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "EmployeeSystem\\Views\\Home\\Index.cshtml",
@@ -87,7 +73,6 @@
               "ViewState": "AgIAAGQAAAAAAAAAAAAAAG0AAABqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-22T14:06:56.912Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -101,7 +86,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-22T13:56:02.819Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -115,12 +99,11 @@
               "ViewState": "AgIAAC8AAAAAAAAAAADwvz8AAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-22T13:43:38.298Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "Privacy.cshtml",
               "DocumentMoniker": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Views\\Home\\Privacy.cshtml",
               "RelativeDocumentMoniker": "EmployeeSystem\\Views\\Home\\Privacy.cshtml",
@@ -129,21 +112,33 @@
               "ViewState": "AgIAAEEAAAAAAAAAAAAawE8AAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-22T14:53:34.287Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 0,
               "Title": "AccountController.cs",
               "DocumentMoniker": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Controllers\\AccountController.cs",
               "RelativeDocumentMoniker": "EmployeeSystem\\Controllers\\AccountController.cs",
               "ToolTip": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Controllers\\AccountController.cs",
               "RelativeToolTip": "EmployeeSystem\\Controllers\\AccountController.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAuwBcAAAAIAAAAAAAAAA==",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAAwKUAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T13:56:08.748Z",
               "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "EmployeeSystem\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "EmployeeSystem\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAwHsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T14:17:09.423Z",
               "OwnerCaption": "%2"
             },
             {
@@ -157,7 +152,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-22T13:56:32.581Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]
