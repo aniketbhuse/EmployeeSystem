@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Aniket\\source\\repos\\aniketbhuse\\EmployeeSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|c:\\users\\aniket\\source\\repos\\aniketbhuse\\employeesystem\\employeesystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|c:\\users\\aniket\\source\\repos\\aniketbhuse\\employeesystem\\employeesystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|c:\\users\\aniket\\source\\repos\\aniketbhuse\\employeesystem\\employeesystem\\views\\home\\editemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\views\\home\\editemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|c:\\users\\aniket\\source\\repos\\aniketbhuse\\employeesystem\\employeesystem\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|c:\\users\\aniket\\source\\repos\\aniketbhuse\\employeesystem\\employeesystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F6D14D62-B32B-E926-31FE-7AC9F9A777E7}|EmployeeSystem\\EmployeeSystem.csproj|solutionrelative:employeesystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EditEmployee.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aniket\\source\\repos\\aniketbhuse\\EmployeeSystem\\EmployeeSystem\\Views\\Home\\EditEmployee.cshtml",
+              "RelativeDocumentMoniker": "EmployeeSystem\\Views\\Home\\EditEmployee.cshtml",
+              "ToolTip": "C:\\Users\\Aniket\\source\\repos\\aniketbhuse\\EmployeeSystem\\EmployeeSystem\\Views\\Home\\EditEmployee.cshtml",
+              "RelativeToolTip": "EmployeeSystem\\Views\\Home\\EditEmployee.cshtml",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAQwJIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-23T08:43:35.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Aniket\\source\\repos\\aniketbhuse\\EmployeeSystem\\EmployeeSystem\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "EmployeeSystem\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Aniket\\source\\repos\\aniketbhuse\\EmployeeSystem\\EmployeeSystem\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "EmployeeSystem\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-23T07:54:05.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Aniket\\source\\repos\\aniketbhuse\\EmployeeSystem\\EmployeeSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "EmployeeSystem\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Aniket\\source\\repos\\aniketbhuse\\EmployeeSystem\\EmployeeSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "EmployeeSystem\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAADwv98AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T06:46:24.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Aniket\\source\\repos\\aniketbhuse\\EmployeeSystem\\EmployeeSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\Aniket\\source\\repos\\aniketbhuse\\EmployeeSystem\\EmployeeSystem\\appsettings.json",
+              "RelativeToolTip": "EmployeeSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-23T06:39:08.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Aniket\\source\\repos\\aniketbhuse\\EmployeeSystem\\EmployeeSystem\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "EmployeeSystem\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Aniket\\source\\repos\\aniketbhuse\\EmployeeSystem\\EmployeeSystem\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "EmployeeSystem\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwCcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T06:26:43.833Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

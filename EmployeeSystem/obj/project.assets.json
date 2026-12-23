@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 3,
   "targets": {
     "net8.0": {
       "Azure.Core/1.25.0": {
@@ -4017,23 +4017,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\MARS\\.nuget\\packages\\": {},
+    "C:\\Users\\Aniket\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\EmployeeSystem.csproj",
+      "projectUniqueName": "C:\\Users\\Aniket\\source\\repos\\aniketbhuse\\EmployeeSystem\\EmployeeSystem\\EmployeeSystem.csproj",
       "projectName": "EmployeeSystem",
-      "projectPath": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\EmployeeSystem.csproj",
-      "packagesPath": "C:\\Users\\MARS\\.nuget\\packages\\",
-      "outputPath": "D:\\Project\\EmployeeSystem\\EmployeeSystem\\obj\\",
+      "projectPath": "C:\\Users\\Aniket\\source\\repos\\aniketbhuse\\EmployeeSystem\\EmployeeSystem\\EmployeeSystem.csproj",
+      "packagesPath": "C:\\Users\\Aniket\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Aniket\\source\\repos\\aniketbhuse\\EmployeeSystem\\EmployeeSystem\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\MARS\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Aniket\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -4046,7 +4046,6 @@
       },
       "frameworks": {
         "net8.0": {
-          "framework": "net8.0",
           "targetAlias": "net8.0",
           "projectReferences": {}
         }
@@ -4061,11 +4060,10 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "11.0.100"
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
       "net8.0": {
-        "framework": "net8.0",
         "targetAlias": "net8.0",
         "dependencies": {
           "Microsoft.EntityFrameworkCore": {
@@ -4100,24 +4098,6 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
-        "downloadDependencies": [
-          {
-            "name": "Microsoft.AspNetCore.App.Ref",
-            "version": "[8.0.34, 8.0.34]"
-          },
-          {
-            "name": "Microsoft.NETCore.App.Host.win-x64",
-            "version": "[8.0.34, 8.0.34]"
-          },
-          {
-            "name": "Microsoft.NETCore.App.Ref",
-            "version": "[8.0.34, 8.0.34]"
-          },
-          {
-            "name": "Microsoft.WindowsDesktop.App.Ref",
-            "version": "[8.0.34, 8.0.34]"
-          }
-        ],
         "frameworkReferences": {
           "Microsoft.AspNetCore.App": {
             "privateAssets": "none"
@@ -4126,7 +4106,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
